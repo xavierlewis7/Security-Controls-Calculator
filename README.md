@@ -69,7 +69,7 @@ security-controls-calculator/
 | Cost-benefit analysis | Models 3-year investment return to justify security spend |
 
 ## Live Demo
-[View live app]
+[View live app](https://security-controls-calculator-wzht78a9bl5czybqp8egwn.streamlit.app/)
 
 ## Author
 **Xavier Lewis**
